@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/compliance-framework/plugin-aws-cloudfront-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.22.0 ([#13](https://github.com/compliance-framework/plugin-aws-cloudfront-policies/issues/13)) ([bdc1990](https://github.com/compliance-framework/plugin-aws-cloudfront-policies/commit/bdc19909f4a979b139676aa7e632e527a5b4ebc9))
+
 ## [0.1.1](https://github.com/compliance-framework/plugin-aws-cloudfront-policies/compare/v0.1.0...v0.1.1) (2026-10-28)
 
 
